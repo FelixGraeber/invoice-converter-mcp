@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.invoice-converter/mcp",
+  "name": "io.github.FelixGraeber/invoice-converter-mcp",
   "title": "Invoice Converter",
   "description": "Free KoSIT XRechnung/ZUGFeRD validation and EN 16931 e-invoice conversion",
   "version": "1.0.0",

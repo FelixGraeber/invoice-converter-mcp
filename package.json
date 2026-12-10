@@ -40,5 +40,5 @@
   "bugs": {
     "url": "https://github.com/FelixGraeber/invoice-converter-mcp/issues"
   },
-  "mcpName": "com.invoice-converter/mcp"
+  "mcpName": "io.github.FelixGraeber/invoice-converter-mcp"
 }
