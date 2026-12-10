@@ -5,7 +5,7 @@
   "license": "MIT",
   "type": "module",
   "bin": {
-    "invoice-converter-mcp": "./bin/invoice-converter-mcp.mjs"
+    "invoice-converter-mcp": "bin/invoice-converter-mcp.mjs"
   },
   "files": [
     "bin/",
@@ -35,7 +35,7 @@
   "homepage": "https://www.invoice-converter.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/FelixGraeber/invoice-converter-mcp.git"
+    "url": "git+https://github.com/FelixGraeber/invoice-converter-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/FelixGraeber/invoice-converter-mcp/issues"
