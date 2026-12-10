@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.invoice-converter/mcp",
+  "title": "Invoice Converter",
+  "description": "Free KoSIT XRechnung/ZUGFeRD validation and EN 16931 e-invoice conversion",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.invoice-converter.com",
+  "repository": {
+    "url": "https://github.com/FelixGraeber/invoice-converter-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.invoice-converter.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://www.invoice-converter.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.invoice-converter.com/api/v1/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. 'Bearer <External API key>' for metered conversion; validation works without it.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
