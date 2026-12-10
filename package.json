@@ -1,6 +1,6 @@
 {
   "name": "invoice-converter-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Free KoSIT XRechnung & ZUGFeRD validation, rule explanation, Leitweg-ID check, and EN 16931 e-invoice conversion MCP client for Claude, Cursor, VS Code, Codex, and Windsurf.",
   "license": "MIT",
   "type": "module",

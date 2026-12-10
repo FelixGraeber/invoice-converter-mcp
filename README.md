@@ -5,6 +5,7 @@ Authoritative **KoSIT XRechnung 3.0.2**, **ZUGFeRD / Factur-X**, **Peppol BIS Bi
 - **Free out of the box (no login or API key required):** `validate_einvoice`, `explain_validation_error`, and `check_leitweg_id` on `/api/v1/mcp` (rate-limited per IP/day).
 - **1-Click OAuth 2.1 in Cursor, Claude Code, VS Code, Windsurf & Codex:** connect `https://mcp.invoice-converter.com/mcp` directly via Loopback Dynamic Client Registration (RFC 7591 + RFC 8252 + PKCE) — includes 1 free connected-assistant conversion per account.
 - **1-Click in Claude (Web, Desktop, Mobile):** [Claude Connectors Directory — Invoice Converter](https://claude.ai/directory/connectors/invoice-converter).
+- **Listed on Glama:** [Invoice Converter on Glama MCP Registry](https://glama.ai/mcp/servers/FelixGraeber/invoice-converter-mcp) — browse tools, inspect the quality score, or test online with [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 - **Metered PDF & Canonical JSON Conversion (API Key):** Pass your External API Bearer key from [invoice-converter.com/en/developer-api](https://www.invoice-converter.com/en/developer-api).
 
 ---
@@ -111,8 +112,23 @@ Connect with one click from the official Claude Directory:
 
 ---
 
+## Glama MCP Registry
+
+Try Invoice Converter directly from its [Glama MCP server listing](https://glama.ai/mcp/servers/FelixGraeber/invoice-converter-mcp) before installing:
+
+- Browse the server's tools and check its quality score.
+- Test the server online using [Glama MCP Inspector](https://glama.ai/mcp/inspector).
+
+<a href="https://glama.ai/mcp/servers/FelixGraeber/invoice-converter-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/FelixGraeber/invoice-converter-mcp/badge" alt="Invoice Converter MCP server" />
+</a>
+
+---
+
 ## Open Data & Documentation
 - **Agent landing page & tool schemas:** [mcp.invoice-converter.com/agents](https://mcp.invoice-converter.com/agents)
+- **Cursor & Claude Code MCP Guide:** [invoice-converter.com/en/resources/cursor-claude-code-mcp](https://www.invoice-converter.com/en/resources/cursor-claude-code-mcp)
+- **n8n E-Invoice Automation Guide & Template:** [invoice-converter.com/en/resources/n8n-einvoice-automation](https://www.invoice-converter.com/en/resources/n8n-einvoice-automation)
 - **Developer API & OpenAPI 3.1:** [invoice-converter.com/en/developer-api](https://www.invoice-converter.com/en/developer-api)
 - **Claude Connector Guide:** [invoice-converter.com/en/resources/claude-connector](https://www.invoice-converter.com/en/resources/claude-connector)
 - **EU E-Invoicing Mandates Dataset (CC BY 4.0):** [JSON](https://www.invoice-converter.com/data/e-invoicing-mandates.json) · [CSV](https://www.invoice-converter.com/data/e-invoicing-mandates.csv) · [Calendar (.ics)](https://www.invoice-converter.com/calendar/en/all.ics)

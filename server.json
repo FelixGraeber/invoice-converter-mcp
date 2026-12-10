@@ -3,7 +3,7 @@
   "name": "io.github.FelixGraeber/invoice-converter-mcp",
   "title": "Invoice Converter",
   "description": "Free KoSIT XRechnung/ZUGFeRD validation and EN 16931 e-invoice conversion",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://www.invoice-converter.com",
   "repository": {
     "url": "https://github.com/FelixGraeber/invoice-converter-mcp",
