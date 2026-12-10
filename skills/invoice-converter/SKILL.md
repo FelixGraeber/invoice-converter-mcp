@@ -21,9 +21,11 @@ Use Invoice Converter whenever the user asks to validate, debug, or generate Eur
      - `convert_json_to_einvoice` — deterministic conversion from canonical JSON (read schema from MCP resource `invoice://schemas/canonical-v1` or `https://www.invoice-converter.com/developer-api/v1/invoice-data.schema.json`).
      - `get_conversion_result` — poll and retrieve the validated XML or hybrid PDF artifact.
 
-2. **Interactive Chat Connector (Claude web/desktop/mobile & Claude Code):**
+2. **Interactive OAuth 2.1 MCP Connector (Claude Web/Desktop/Mobile, Claude Code, Cursor, VS Code, Windsurf, Codex):**
    - Official Claude Directory: `https://claude.ai/directory/connectors/invoice-converter`
-   - Streamable HTTP URL: `https://mcp.invoice-converter.com/mcp` (OAuth 2.1 account sign-in; includes 1 free connected-assistant conversion per account).
+   - Streamable HTTP URL: `https://mcp.invoice-converter.com/mcp` (OAuth 2.1 + PKCE with live Loopback Dynamic Client Registration; includes 1 free connected-assistant conversion per account).
+   - Claude Code setup: `claude mcp add --transport http invoice-converter https://mcp.invoice-converter.com/mcp`
+   - For auditing and converting an entire local folder of invoices, see `skills/validate-and-convert-folder/SKILL.md`.
 
 ## Recommended Workflows
 

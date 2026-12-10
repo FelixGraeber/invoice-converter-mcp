@@ -2,17 +2,40 @@
 
 Authoritative **KoSIT XRechnung 3.0.2**, **ZUGFeRD / Factur-X**, **Peppol BIS Billing 3.0**, **UBL 2.1**, and **CII (EN 16931)** e-invoice validation and conversion for AI assistants and coding agents.
 
-- **Free out of the box (no API key required):** `validate_einvoice`, `explain_validation_error`, and `check_leitweg_id` (rate-limited per IP/day).
-- **1-Click in Claude:** [Claude Connectors Directory — Invoice Converter](https://claude.ai/directory/connectors/invoice-converter) (OAuth 2.1, includes 1 free connected-assistant conversion per account).
-- **Metered PDF & Canonical JSON Conversion:** Pass your External API Bearer key from [invoice-converter.com/en/developer-api](https://www.invoice-converter.com/en/developer-api).
+- **Free out of the box (no login or API key required):** `validate_einvoice`, `explain_validation_error`, and `check_leitweg_id` on `/api/v1/mcp` (rate-limited per IP/day).
+- **1-Click OAuth 2.1 in Cursor, Claude Code, VS Code, Windsurf & Codex:** connect `https://mcp.invoice-converter.com/mcp` directly via Loopback Dynamic Client Registration (RFC 7591 + RFC 8252 + PKCE) — includes 1 free connected-assistant conversion per account.
+- **1-Click in Claude (Web, Desktop, Mobile):** [Claude Connectors Directory — Invoice Converter](https://claude.ai/directory/connectors/invoice-converter).
+- **Metered PDF & Canonical JSON Conversion (API Key):** Pass your External API Bearer key from [invoice-converter.com/en/developer-api](https://www.invoice-converter.com/en/developer-api).
 
 ---
 
-## Quickstart: Connect in 10 Seconds (No API Key Needed for Validation)
+## Quickstart: Connect in 10 Seconds
 
-### Remote Streamable HTTP (Claude Code, Cursor, VS Code, Windsurf, Codex)
+### Interactive OAuth 2.1 (PDF → E-Invoice Conversion in Claude Code, Cursor, VS Code, Windsurf, Codex)
 
-Add to `.mcp.json` / MCP client config:
+**Claude Code:**
+
+```bash
+claude mcp add --transport http invoice-converter https://mcp.invoice-converter.com/mcp
+```
+
+**Cursor / VS Code / Windsurf (`mcp.json`):**
+
+```json
+{
+  "mcpServers": {
+    "invoice-converter": {
+      "url": "https://mcp.invoice-converter.com/mcp"
+    }
+  }
+}
+```
+
+On first use, your browser opens the Invoice Converter OAuth consent screen where you sign in, pick the company for this connection, and approve access. You can review or revoke connected AI clients anytime in **Profile → Connected AI clients**.
+
+### Free Validation Without Login (`/api/v1/mcp`)
+
+Add to `.mcp.json` / MCP client config (zero auth required for KoSIT validation, error explanation, and Leitweg-ID checks):
 
 ```json
 {
@@ -81,9 +104,10 @@ Connect with one click from the official Claude Directory:
 
 ---
 
-## Agent Skill (`SKILL.md`)
+## Bundled Agent Skills (`SKILL.md`)
 
-Install the bundled skill (`skills/invoice-converter/SKILL.md`) in Claude Code, Codex, or Cursor so your coding agent automatically validates e-invoices and repairs KoSIT errors using the official rules.
+- [`skills/invoice-converter/SKILL.md`](skills/invoice-converter/SKILL.md) — validate, debug, and convert single European e-invoices with official KoSIT rules.
+- [`skills/validate-and-convert-folder/SKILL.md`](skills/validate-and-convert-folder/SKILL.md) — audit an entire local invoice folder (`./invoices/`), flag blocking KoSIT errors, and convert missing PDFs into validated XRechnung/ZUGFeRD e-invoices with human confirmation.
 
 ---
 
