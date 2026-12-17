@@ -1,5 +1,7 @@
 # Invoice Converter MCP & Agent Kit
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-felixgraeber-invoice-converter-mcp-1b0df9ac/badge.svg)](https://www.tensorblock.co/mcp/servers/github-felixgraeber-invoice-converter-mcp-1b0df9ac)
+
 Authoritative **KoSIT XRechnung 3.0.2**, **ZUGFeRD / Factur-X**, **Peppol BIS Billing 3.0**, **UBL 2.1**, and **CII (EN 16931)** e-invoice validation and conversion for AI assistants and coding agents.
 
 - **Free out of the box (no login or API key required):** `validate_einvoice`, `explain_validation_error`, and `check_leitweg_id` on `/api/v1/mcp` (rate-limited per IP/day).
